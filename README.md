@@ -18,9 +18,11 @@ cd blog
 | [mysql/ha/](mysql/ha/) | 高可用架构（MHA / MGR / Orchestrator / VRRP） |
 | [mysql/ddl/](mysql/ddl/) | Online DDL、gh-ost 与 pt-osc |
 | [mysql/slowlog/](mysql/slowlog/) | 慢查询日志分析 |
-| [mysql/somecase/](mysql/somecase/) | 实战案例、面试总结、配置模板与监控面板 |
+| [mysql/somecase/](mysql/somecase/) | 实战案例与排障记录 |
+| [mysql/interview/](mysql/interview/) | 面试核心要点、大厂笔记与 OCP 资料 |
+| [mysql/ops/](mysql/ops/) | 运维配置模板、监控面板、权限与架构图 |
 | [sql/](sql/) | SQL 编写、分析与 Vastbase 笔记 |
-| [centos_temp/](centos_temp/) | Linux / CentOS 诊断与内核参考 |
+| [linux/](linux/) | Linux / CentOS 诊断与内核参考 |
 | [pg/](pg/) | PostgreSQL 基础笔记 |
 | [percona-qa/](percona-qa/) | Percona QA 测试脚本库 |
 
@@ -84,14 +86,23 @@ cd blog
 
 ## 四、实战案例、面试与运维工具
 
-### 案例与面试
-- [MySQL 面试核心要点与专题清单 (case.md)](mysql/somecase/case.md)
-- [字节相关笔记](mysql/somecase/字节.md)
+### 实战案例
 - [备份失败 flush table 排查](mysql/somecase/备份失败flushtable.md)
 - [浅谈 binlog format](mysql/somecase/浅谈binlog%20format.md)
-- [MySQL Role 权限管理](mysql/somecase/MySQLrole.md)
 - [OGG SQLServer—MySQL](mysql/somecase/OGG%20SQLServer—MySQL.md)
-- 运维附件：[my.cnf 配置模板](mysql/somecase/mycnf/) | [MySQL Exporter Grafana 面板](mysql/somecase/MySQL%20Exporter%20Dashboard-UPDATE202507181640.json)
+
+### 面试与认证
+- [MySQL 面试核心要点与专题清单 (case.md)](mysql/interview/case.md)
+- [字节相关笔记](mysql/interview/字节.md)
+- [OCP 8.0 认证参考 (PDF)](mysql/interview/ocp8.0.pdf)
+
+### 运维配置、监控与架构图
+- [MySQL Role 权限管理](mysql/ops/MySQLrole.md)
+- [my.cnf 配置模板](mysql/ops/mycnf/)
+- [MySQL Exporter Grafana 面板](mysql/ops/MySQL%20Exporter%20Dashboard-UPDATE202507181640.json)
+- [mysqld_exporter 采集项说明](mysql/ops/mysqld_exporter_collect.txt)
+- [MySQL Shell 拆模记录](mysql/ops/MySQL-Shell拆模.txt)
+- [架构与原理图 (2PC / 备份等)](mysql/ops/diagrams/)
 
 ### 实用运维笔记
 - [percona-toolkit 简单使用汇总](mysql/somecase/资料/percona-toolkit%20简单使用汇总：.md)
@@ -116,7 +127,7 @@ cd blog
 - [Vastbase G100](sql/vastbaseG100.md)
 
 ### Linux / CentOS
-- [CentOS 诊断笔记](centos_temp/centos%20diagnostic.md)
+- [CentOS 诊断笔记](linux/centos%20diagnostic.md)
 
 ### PostgreSQL
 - [PostgreSQL 基础速记](pg/pgbasic.txt)
